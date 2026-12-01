@@ -33,7 +33,7 @@
     "remark-frontmatter": "^5.0.0",
     "remark-mdx-frontmatter": "^6.0.0",
     "tailwindcss": "^4.2.4",
-    "vite": "^8.2.2",
+    "vite": "^8.4.0",
     "wrangler": "^4.142.0"
   }
 }
