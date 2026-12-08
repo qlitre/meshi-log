@@ -2046,15 +2046,15 @@ hast-util-whitespace@^3.0.0:
   dependencies:
     "@types/hast" "^3.0.0"
 
-hono@^4.13.23:
-  version "4.13.23"
-  resolved "https://registry.yarnpkg.com/hono/-/hono-4.13.23.tgz#de26c7b53684a338cf688046f5db346cf8da3432"
-  integrity sha512-OS90dj7dcsftEEWCOef8jRbnHE5lbrOq0hNRqjSyPsOnaGZvvfof1KS05hQNb4kUOCfDq1mG3PmHoX37DMnHQg==
+hono@^5.0.0:
+  version "5.0.0"
+  resolved "https://registry.yarnpkg.com/hono/-/hono-5.0.0.tgz#570c5fb569e9da7ad410d781cd1bdbb768a19ae3"
+  integrity sha512-+EP4+PFiq78pifh+iQKBQFkavoP37i+ZAPaV1cVdU+fpBRe25Sp1M2pwZb01Ixt5d3GL5Hndtv9V9pGHgw7hxw==
 
-honox@^0.1.62:
-  version "0.1.62"
-  resolved "https://registry.yarnpkg.com/honox/-/honox-0.1.62.tgz#e8822ad3ddf41ce39eaffb9ece7b7b1c0522ae31"
-  integrity sha512-fPvoP9MhjMA38gM+NhfOZTFOcxMeI764l+k5o79gETOcpobzkSLrPZnx2JlVLAbaj0LuUrMjcN5Lh3acAEgCUg==
+honox@^0.1.63:
+  version "0.1.63"
+  resolved "https://registry.yarnpkg.com/honox/-/honox-0.1.63.tgz#a911b9eae1ec55b15ff16a09f0237d41b07fcf83"
+  integrity sha512-lWxCkD5f6/FvrNkRPvNXU0uYxGrnnYGMd8jo3TWkbexmOh7ugKTxt94r4A3mDZEQpqm+AIQxOLBbRS5NBPzFLg==
   dependencies:
     "@babel/generator" "7.29.1"
     "@babel/parser" "7.29.3"
