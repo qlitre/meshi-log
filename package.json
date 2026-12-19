@@ -16,8 +16,8 @@
   "dependencies": {
     "@cloudflare/workers-oauth-provider": "^1.2.0",
     "@modelcontextprotocol/server": "^2.4.0",
-    "hono": "^5.0.0",
-    "honox": "^0.1.63",
+    "hono": "^5.0.3",
+    "honox": "^0.1.64",
     "microcms-js-sdk": "^3.4.0",
     "mimetext": "^3.0.28",
     "zod": "^4.6.7"
